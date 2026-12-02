@@ -46,7 +46,7 @@ Future IT Professional helping people get the most out of their tech by solving 
 | Use Operating System Tools and Features | Use a variety of common Windows tools and features, such as Task Manager, Command Prompt, Windows File History, etc. | ✅ Complete | — |
 | Perform Network Troubleshooting | Troubleshoot various network communication issues | ✅ Complete | — |
 | Create a Basic Script in Windows PowerShell | Generate reports by using Windows PowerShell | ✅ Complete | — |
-| Configure and Manages Services | — | ✅ Complete | [Open](https://drive.google.com/file/d/11dLbtgopkwBdsnUEhJNZclb5yS_ti5J7/view?usp=sharing) |
+| Configure and Manages Services | create and filter custom views along with configuring network settings| ✅ Complete | [Open](https://drive.google.com/file/d/11dLbtgopkwBdsnUEhJNZclb5yS_ti5J7/view?usp=sharing) |
 
 </details>
 
